@@ -1,0 +1,998 @@
+russell,ximena,98095162,obg,Obstetrics and Gynecology
+bonilla,jessica,37850680,obg,Obstetrics and Gynecology
+lopez,paris,71406885,obg,Obstetrics and Gynecology
+watson,luisa,45620911,obg,Obstetrics and Gynecology
+steele,mariah,69812376,obg,Obstetrics and Gynecology
+mccall,eloise,97576505,obg,Obstetrics and Gynecology
+coffey,lena,78941933,obg,Obstetrics and Gynecology
+hobbs,leona,64306060,obg,Obstetrics and Gynecology
+friedman,kiana,50168012,obg,Obstetrics and Gynecology
+gates,ansley,38375562,obg,Obstetrics and Gynecology
+castillo,sylas,91989332,obg,Obstetrics and Gynecology
+duffy,sage,25495035,obg,Obstetrics and Gynecology
+santana,teagan,58003700,obg,Obstetrics and Gynecology
+benitez,paloma,59573648,obg,Obstetrics and Gynecology
+vu,legacy,97226835,obg,Obstetrics and Gynecology
+higgins,alma,32501130,obg,Obstetrics and Gynecology
+petersen,amara,26837699,obg,Obstetrics and Gynecology
+calderon,alivia,99102408,obg,Obstetrics and Gynecology
+cole,talia,12980487,obg,Obstetrics and Gynecology
+vang,raelyn,53473487,obg,Obstetrics and Gynecology
+hernandez,yaretzi,98998446,obg,Obstetrics and Gynecology
+pierce,hayden,64985859,obg,Obstetrics and Gynecology
+farley,forest,14125802,obg,Obstetrics and Gynecology
+kennedy,alondra,58982885,obg,Obstetrics and Gynecology
+rodgers,legacy,72416639,obg,Obstetrics and Gynecology
+ho,khalid,87380700,obg,Obstetrics and Gynecology
+brewer,danna,33303690,obg,Obstetrics and Gynecology
+benton,wren,91141627,obg,Obstetrics and Gynecology
+butler,troy,50896185,obg,Obstetrics and Gynecology
+mcclain,george,12462589,obg,Obstetrics and Gynecology
+woodward,rebecca,52845414,obg,Obstetrics and Gynecology
+stewart,alma,48102511,obg,Obstetrics and Gynecology
+hawkins,van,21875907,obg,Obstetrics and Gynecology
+archer,erin,27997980,obg,Obstetrics and Gynecology
+moore,apollo,22333818,obg,Obstetrics and Gynecology
+bartlett,madeline,15240978,obg,Obstetrics and Gynecology
+wood,raya,51222341,obg,Obstetrics and Gynecology
+kane,sadie,75545653,obg,Obstetrics and Gynecology
+mora,kayla,25614145,obg,Obstetrics and Gynecology
+friedman,dakari,62719529,obg,Obstetrics and Gynecology
+everett,mario,47243861,obg,Obstetrics and Gynecology
+robbins,charlie,48252573,obg,Obstetrics and Gynecology
+patterson,jaylin,72548724,obg,Obstetrics and Gynecology
+diaz,kamari,69278005,obg,Obstetrics and Gynecology
+bradley,marcus,92516217,obg,Obstetrics and Gynecology
+alexander,zayne,92434234,obg,Obstetrics and Gynecology
+chavez,rayna,36538894,obg,Obstetrics and Gynecology
+sherman,kaiya,48967176,obg,Obstetrics and Gynecology
+middleton,finnley,32506284,obg,Obstetrics and Gynecology
+burgess,regina,60798216,obg,Obstetrics and Gynecology
+ford,leonidas,84079074,obg,Obstetrics and Gynecology
+jackson,vanessa,66114732,obg,Obstetrics and Gynecology
+maldonado,zion,10868163,obg,Obstetrics and Gynecology
+shannon,aydin,64266980,obg,Obstetrics and Gynecology
+daugherty,abby,39989899,obg,Obstetrics and Gynecology
+hardy,vincent,75833255,obg,Obstetrics and Gynecology
+gillespie,sage,80657885,obg,Obstetrics and Gynecology
+hobbs,leonel,87431046,obg,Obstetrics and Gynecology
+burton,nico,77395340,obg,Obstetrics and Gynecology
+contreras,rivka,79730868,obg,Obstetrics and Gynecology
+hess,cassandra,82646067,obg,Obstetrics and Gynecology
+lugo,gloria,46874321,obg,Obstetrics and Gynecology
+bruce,ariella,29319747,obg,Obstetrics and Gynecology
+michael,maleah,47449632,obg,Obstetrics and Gynecology
+austin,keenan,69408742,obg,Obstetrics and Gynecology
+maddox,cameron,90418061,obg,Obstetrics and Gynecology
+arroyo,killian,48892454,obg,Obstetrics and Gynecology
+liu,parker,18954174,obg,Obstetrics and Gynecology
+swanson,valerie,69011840,obg,Obstetrics and Gynecology
+kim,matilda,19645539,obg,Obstetrics and Gynecology
+vo,emery,30629740,obg,Obstetrics and Gynecology
+christian,miracle,18429661,obg,Obstetrics and Gynecology
+barber,derrick,83302937,psy,Psychiatry
+landry,atlas,18995693,psy,Psychiatry
+yu,westley,59621844,psy,Psychiatry
+lowe,holly,20642634,psy,Psychiatry
+miranda,logan,28598127,psy,Psychiatry
+strickland,reagan,55641513,psy,Psychiatry
+washington,giovanna,57535872,psy,Psychiatry
+carson,ocean,26725151,psy,Psychiatry
+farrell,gabriella,21819326,psy,Psychiatry
+yang,autumn,49085750,psy,Psychiatry
+sims,casen,41633659,psy,Psychiatry
+ellis,phoenix,97440828,psy,Psychiatry
+greer,hadleigh,76462555,psy,Psychiatry
+nichols,loretta,18564678,psy,Psychiatry
+owen,marina,85692240,psy,Psychiatry
+ali,lena,94228322,psy,Psychiatry
+duke,cullen,55256721,psy,Psychiatry
+griffin,angelina,58288844,psy,Psychiatry
+white,theodore,35262267,psy,Psychiatry
+velasquez,jadiel,42833765,psy,Psychiatry
+andersen,sloane,88685067,psy,Psychiatry
+bender,river,85115064,psy,Psychiatry
+huffman,gavin,56562284,psy,Psychiatry
+rollins,daisy,67422448,psy,Psychiatry
+lewis,sophie,62628073,psy,Psychiatry
+arellano,lea,64347655,psy,Psychiatry
+dodson,jones,40291952,psy,Psychiatry
+gibbs,tristen,25110112,psy,Psychiatry
+payne,stephen,96125916,psy,Psychiatry
+marks,cullen,83267557,psy,Psychiatry
+gray,henry,22264527,psy,Psychiatry
+rosales,lyla,82564520,psy,Psychiatry
+hicks,hugo,84283193,psy,Psychiatry
+holmes,felix,79556414,psy,Psychiatry
+sloan,alvaro,51437728,psy,Psychiatry
+bishop,briar,22767244,psy,Psychiatry
+harrell,titus,44481478,psy,Psychiatry
+bauer,marlee,81242647,psy,Psychiatry
+sellers,seven,98693627,psy,Psychiatry
+bruce,caleb,94656831,psy,Psychiatry
+mendez,hayley,37407747,psy,Psychiatry
+shaffer,enoch,89985556,psy,Psychiatry
+lambert,irene,31937973,psy,Psychiatry
+knox,oakley,65841875,psy,Psychiatry
+gray,sawyer,45024805,psy,Psychiatry
+moreno,beckham,99937134,psy,Psychiatry
+ponce,raquel,81188609,psy,Psychiatry
+cantrell,remi,35722845,psy,Psychiatry
+hart,coen,46457781,psy,Psychiatry
+juarez,crosby,11032286,psy,Psychiatry
+meza,maisie,51333982,psy,Psychiatry
+decker,bowen,88006522,psy,Psychiatry
+johns,oakley,24292678,psy,Psychiatry
+acosta,finley,52965076,psy,Psychiatry
+acevedo,ximena,86431437,psy,Psychiatry
+whitney,ivanna,47890010,psy,Psychiatry
+hoover,elliot,13105704,psy,Psychiatry
+zavala,stanley,46149245,psy,Psychiatry
+alexander,cash,79619086,psy,Psychiatry
+vazquez,manuel,70599098,psy,Psychiatry
+moran,hattie,68730410,psy,Psychiatry
+franklin,lyra,76283640,psy,Psychiatry
+oneill,melany,27042771,psy,Psychiatry
+rios,mary,74221007,psy,Psychiatry
+reeves,emberly,20991609,psy,Psychiatry
+keith,jayleen,52474964,psy,Psychiatry
+trujillo,kaiden,77153612,psy,Psychiatry
+fleming,romina,45350554,psy,Psychiatry
+kirby,haven,92913974,psy,Psychiatry
+daniel,amaya,19096459,psy,Psychiatry
+valdez,valery,25245964,psy,Psychiatry
+neal,kenzie,94743844,psy,Psychiatry
+huber,elliot,50670351,psy,Psychiatry
+vaughan,serenity,95827653,psy,Psychiatry
+potter,milo,72164540,psy,Psychiatry
+reilly,hendrix,47703607,psy,Psychiatry
+wise,dream,86561931,psy,Psychiatry
+gutierrez,paloma,51322318,psy,Psychiatry
+greer,kalani,95999229,psy,Psychiatry
+gonzales,hugo,88553332,psy,Psychiatry
+herrera,abdullah,73804262,psy,Psychiatry
+nguyen,kamryn,97185739,psy,Psychiatry
+sierra,troy,72198562,psy,Psychiatry
+jaramillo,dakari,80114488,psy,Psychiatry
+warner,analia,99856625,psy,Psychiatry
+navarro,duke,26827640,psy,Psychiatry
+paul,ian,89539175,psy,Psychiatry
+rodgers,lilah,43552943,psy,Psychiatry
+allen,kiaan,63543547,psy,Psychiatry
+benson,zayden,75904837,psy,Psychiatry
+cameron,marisol,16642484,psy,Psychiatry
+duke,promise,97696306,psy,Psychiatry
+osborne,kyra,83341919,psy,Psychiatry
+logan,maria,30116252,psy,Psychiatry
+zuniga,arian,84451037,psy,Psychiatry
+mckee,kashton,35973242,psy,Psychiatry
+woodard,paola,35390917,psy,Psychiatry
+cameron,jefferson,80760465,psy,Psychiatry
+yoder,kace,27675945,psy,Psychiatry
+mcgee,orion,26425931,psy,Psychiatry
+santos,kobe,22720870,psy,Psychiatry
+noble,annabella,15023900,psy,Psychiatry
+finley,bodhi,10969236,psy,Psychiatry
+mccoy,augustine,22374091,psy,Psychiatry
+peralta,elina,46137414,psy,Psychiatry
+sosa,gunnar,40966619,psy,Psychiatry
+mccoy,khari,74972840,psy,Psychiatry
+shannon,dior,23701120,psy,Psychiatry
+mcpherson,yosef,97009917,psy,Psychiatry
+brooks,sophia,19210935,psy,Psychiatry
+lu,elodie,57958429,psy,Psychiatry
+santana,mateo,29689181,psy,Psychiatry
+cortez,mohamed,30227720,psy,Psychiatry
+hunter,harrison,74165303,psy,Psychiatry
+underwood,jaylen,94577961,psy,Psychiatry
+trejo,rachel,30513972,psy,Psychiatry
+frank,kyro,60703243,psy,Psychiatry
+bentley,roland,97640717,psy,Psychiatry
+elliott,adan,92227956,psy,Psychiatry
+willis,enoch,77692894,psy,Psychiatry
+vaughan,brock,92602571,psy,Psychiatry
+kaur,kali,34191712,psy,Psychiatry
+edwards,ramon,12699796,psy,Psychiatry
+mcconnell,hazel,42392592,psy,Psychiatry
+reyna,hakeem,30187019,psy,Psychiatry
+petersen,danielle,15627428,psy,Psychiatry
+hahn,angel,51930982,psy,Psychiatry
+martinez,abdullah,59861803,psy,Psychiatry
+owens,ansley,22297007,psy,Psychiatry
+jackson,hudson,51303433,psy,Psychiatry
+dunlap,aspen,31666113,psy,Psychiatry
+avalos,makai,11542393,psy,Psychiatry
+hoover,holland,90522859,psy,Psychiatry
+pruitt,tru,56181245,psy,Psychiatry
+gray,melani,54564202,psy,Psychiatry
+rangel,corey,32724731,psy,Psychiatry
+larsen,emmalynn,82084528,psy,Psychiatry
+houston,blair,33477615,psy,Psychiatry
+vaughan,melany,90245430,psy,Psychiatry
+tate,leif,62433405,psy,Psychiatry
+ward,koda,69049633,psy,Psychiatry
+sanders,alberto,70749897,psy,Psychiatry
+mcmillan,wells,86958651,psy,Psychiatry
+conley,graham,41949825,psy,Psychiatry
+fitzpatrick,marcellus,97954373,psy,Psychiatry
+stevenson,jenesis,86067362,psy,Psychiatry
+dominguez,saul,35176031,psy,Psychiatry
+lim,caleb,15177030,psy,Psychiatry
+bowman,dustin,27017058,psy,Psychiatry
+reeves,kamila,30980186,psy,Psychiatry
+huffman,gael,97772419,psy,Psychiatry
+west,malaysia,38653504,psy,Psychiatry
+terry,lincoln,93160069,psy,Psychiatry
+bonilla,harlan,18256748,psy,Psychiatry
+peck,ailani,37004829,psy,Psychiatry
+walter,carson,91296287,psy,Psychiatry
+burns,grady,60332348,psy,Psychiatry
+barrett,calum,32475643,psy,Psychiatry
+bailey,gatlin,74024343,psy,Psychiatry
+alexander,levi,13224733,psy,Psychiatry
+keith,aleah,40282168,psy,Psychiatry
+browning,aspen,18764759,psy,Psychiatry
+atkinson,capri,57557267,psy,Psychiatry
+morrow,braylee,52861335,psy,Psychiatry
+small,joshua,84907446,psy,Psychiatry
+french,gloria,99066120,psy,Psychiatry
+oliver,katie,11228910,psy,Psychiatry
+weber,israel,54488525,psy,Psychiatry
+travis,leila,34510776,psy,Psychiatry
+chan,paulina,53988569,psy,Psychiatry
+medina,yahir,62299264,psy,Psychiatry
+roach,samir,56956586,psy,Psychiatry
+hanna,saylor,40374303,psy,Psychiatry
+duncan,luna,14140934,psy,Psychiatry
+nava,macy,11475838,psy,Psychiatry
+wood,omari,33270316,psy,Psychiatry
+allen,delilah,65621722,psy,Psychiatry
+pierce,stanley,90228751,psy,Psychiatry
+fowler,marleigh,58754021,psy,Psychiatry
+sanders,roberto,77468761,psy,Psychiatry
+vincent,luciano,42152749,psy,Psychiatry
+gross,averie,66505945,psy,Psychiatry
+buchanan,chandler,69381723,psy,Psychiatry
+salazar,harlan,38313413,psy,Psychiatry
+vega,jazmine,52838350,psy,Psychiatry
+brandt,ulises,22132488,psy,Psychiatry
+wilson,zyair,25249545,psy,Psychiatry
+franklin,kataleya,35619934,psy,Psychiatry
+raymond,camilla,41757430,psy,Psychiatry
+clayton,ezequiel,47483442,psy,Psychiatry
+lyons,darren,46964816,psy,Psychiatry
+peck,otis,50038706,psy,Psychiatry
+barker,robert,32959828,psy,Psychiatry
+mullen,damon,46797534,psy,Psychiatry
+ruiz,brinley,53066564,psy,Psychiatry
+rivas,frederick,94158256,psy,Psychiatry
+carlson,deacon,28810171,psy,Psychiatry
+hart,jaxen,22673997,psy,Psychiatry
+dominguez,jasmine,75095453,psy,Psychiatry
+henson,murphy,33311025,psy,Psychiatry
+page,mckenzie,38187146,psy,Psychiatry
+bradshaw,fletcher,17916728,psy,Psychiatry
+morris,makenna,63615089,psy,Psychiatry
+david,zoey,36113131,psy,Psychiatry
+petersen,roman,40719173,psy,Psychiatry
+andersen,leslie,90710156,psy,Psychiatry
+flores,max,65487099,psy,Psychiatry
+erickson,yamileth,48621837,psy,Psychiatry
+walls,alia,89152072,psy,Psychiatry
+vo,annabelle,57108965,psy,Psychiatry
+bentley,miles,51729659,psy,Psychiatry
+ayers,trevor,48114137,psy,Psychiatry
+willis,belen,66515385,psy,Psychiatry
+ortega,jordyn,22150364,psy,Psychiatry
+whitney,oakley,44528761,psy,Psychiatry
+robertson,emery,97125784,psy,Psychiatry
+harrison,alexis,22041600,psy,Psychiatry
+person,damon,48892885,psy,Psychiatry
+frost,jeremiah,55011299,psy,Psychiatry
+blackburn,ansley,33166092,emd,Emergency Medicine
+bowers,zechariah,20747762,emd,Emergency Medicine
+burnett,allen,71068366,emd,Emergency Medicine
+calhoun,nelson,77625579,emd,Emergency Medicine
+yoder,juliet,82303547,emd,Emergency Medicine
+esquivel,parker,68410730,emd,Emergency Medicine
+barber,jovie,73430617,emd,Emergency Medicine
+warner,aliyah,78371710,emd,Emergency Medicine
+mathis,koda,12719287,emd,Emergency Medicine
+hardy,lylah,97689901,emd,Emergency Medicine
+ruiz,colt,30057697,emd,Emergency Medicine
+lin,colson,46562167,emd,Emergency Medicine
+leonard,margot,83682970,emd,Emergency Medicine
+duke,kamryn,62036908,emd,Emergency Medicine
+sutton,cayson,75156836,emd,Emergency Medicine
+vang,marlowe,88703653,emd,Emergency Medicine
+hanna,lane,61430172,emd,Emergency Medicine
+mendoza,bruno,70286510,emd,Emergency Medicine
+garza,kenia,16841360,emd,Emergency Medicine
+le,kimora,25569634,emd,Emergency Medicine
+bender,cassidy,74137322,emd,Emergency Medicine
+boyle,madeleine,83193949,emd,Emergency Medicine
+king,jaxson,74405580,emd,Emergency Medicine
+rogers,milena,67923939,emd,Emergency Medicine
+owen,elina,36176059,emd,Emergency Medicine
+wise,bria,44901894,emd,Emergency Medicine
+glenn,julian,43007370,emd,Emergency Medicine
+salinas,nicholas,39119205,emd,Emergency Medicine
+george,eileen,86625023,emd,Emergency Medicine
+zavala,zachariah,15444402,emd,Emergency Medicine
+rose,amos,59646700,emd,Emergency Medicine
+blair,zoe,83765481,emd,Emergency Medicine
+soto,maison,97412154,emd,Emergency Medicine
+tyler,ben,91041900,emd,Emergency Medicine
+tran,milan,22841474,emd,Emergency Medicine
+kelley,rafael,21409744,emd,Emergency Medicine
+torres,ahmad,34278955,emd,Emergency Medicine
+barry,kiaan,11728294,emd,Emergency Medicine
+huffman,kaliyah,28672550,emd,Emergency Medicine
+montes,franco,20088936,emd,Emergency Medicine
+trujillo,gwendolyn,64453131,emd,Emergency Medicine
+jennings,yareli,68080820,emd,Emergency Medicine
+griffith,tony,44257771,emd,Emergency Medicine
+hawkins,william,12794804,emd,Emergency Medicine
+hudson,skylar,36607830,emd,Emergency Medicine
+bruce,mckinley,60129606,emd,Emergency Medicine
+wagner,mathew,57917654,emd,Emergency Medicine
+chen,mohamed,29516791,emd,Emergency Medicine
+conner,amir,66609293,emd,Emergency Medicine
+hendricks,elisha,97631981,emd,Emergency Medicine
+atkins,clayton,79087501,emd,Emergency Medicine
+love,boone,80181804,emd,Emergency Medicine
+barber,raina,27133580,emd,Emergency Medicine
+harrison,elian,82741521,emd,Emergency Medicine
+meadows,carl,85905197,emd,Emergency Medicine
+knapp,frederick,39240850,emd,Emergency Medicine
+moore,adley,19564336,emd,Emergency Medicine
+riley,jemma,74995670,emd,Emergency Medicine
+ortega,hayden,90904354,emd,Emergency Medicine
+goodwin,dante,85219979,emd,Emergency Medicine
+lindsey,samson,46892530,emd,Emergency Medicine
+marshall,lyla,34461533,emd,Emergency Medicine
+mccormick,emani,72665404,emd,Emergency Medicine
+freeman,aya,57941706,emd,Emergency Medicine
+escobar,jeremias,26145482,emd,Emergency Medicine
+raymond,emmaline,62707984,emd,Emergency Medicine
+valentine,promise,59292620,emd,Emergency Medicine
+schultz,robert,92651905,emd,Emergency Medicine
+calhoun,zora,59412801,emd,Emergency Medicine
+powell,mya,53494114,emd,Emergency Medicine
+bautista,nathalia,96593618,emd,Emergency Medicine
+mathis,ada,26894573,emd,Emergency Medicine
+warren,zara,86870528,emd,Emergency Medicine
+baxter,enzo,72725284,emd,Emergency Medicine
+christian,turner,49957419,emd,Emergency Medicine
+fischer,louise,37096210,emd,Emergency Medicine
+correa,makenzie,74296064,emd,Emergency Medicine
+mason,ailani,46648450,emd,Emergency Medicine
+dougherty,jordyn,25921062,emd,Emergency Medicine
+juarez,wallace,58645875,emd,Emergency Medicine
+vega,jaylen,10965772,emd,Emergency Medicine
+lam,banks,34559017,emd,Emergency Medicine
+ware,royal,38234009,emd,Emergency Medicine
+evans,myla,31033932,emd,Emergency Medicine
+mccoy,lena,72082514,emd,Emergency Medicine
+love,mya,41179601,emd,Emergency Medicine
+choi,jaxton,96827260,emd,Emergency Medicine
+haynes,scarlett,77095718,emd,Emergency Medicine
+vo,crosby,66283031,emd,Emergency Medicine
+willis,egypt,79447378,emd,Emergency Medicine
+spears,quinn,82196671,emd,Emergency Medicine
+kelley,kai,57285692,emd,Emergency Medicine
+carter,marvin,67040175,nrp,Neurology - Pediatric
+cain,gemma,36055257,nrp,Neurology - Pediatric
+holland,princeton,87518693,nrp,Neurology - Pediatric
+greer,charley,67304122,nrp,Neurology - Pediatric
+may,osiris,10686419,nrp,Neurology - Pediatric
+schmitt,felicity,63998879,nrp,Neurology - Pediatric
+gill,brynleigh,24705802,nrp,Neurology - Pediatric
+shepard,kennedy,49851582,nrp,Neurology - Pediatric
+shannon,catherine,16029399,nrp,Neurology - Pediatric
+cortes,ruby,17213767,hep,Hematological Pathology
+berg,ari,62441690,hep,Hematological Pathology
+gillespie,muhammad,51223483,php,Public Health and Preventive Medicine
+lowe,elias,71157824,php,Public Health and Preventive Medicine
+spears,irene,12663450,php,Public Health and Preventive Medicine
+daniel,harley,84327436,anc,Anesthesiology - Clinician Investigator Program
+wagner,aliyah,26748240,anc,Anesthesiology - Clinician Investigator Program
+henderson,nathan,81958230,dmt,Dermatology
+gates,jayson,39407080,dmt,Dermatology
+frank,saul,56976377,dmt,Dermatology
+shields,jericho,91946508,dmt,Dermatology
+bond,grayson,66402268,dmt,Dermatology
+peterson,michaela,38917799,dmt,Dermatology
+magana,kaiya,68942878,dmt,Dermatology
+galindo,khaleesi,98408769,dmt,Dermatology
+griffith,charlotte,60161827,dmt,Dermatology
+nielsen,aubrielle,26054726,dmt,Dermatology
+hamilton,peyton,20130652,dmt,Dermatology
+huerta,joy,72392856,dmt,Dermatology
+shepherd,lainey,48633995,dmt,Dermatology
+horn,charley,66568055,dmt,Dermatology
+sullivan,ricardo,28117843,dmt,Dermatology
+espinosa,gemma,69924247,dmt,Dermatology
+mosley,jada,85735198,dmt,Dermatology
+walton,derrick,28641102,dmt,Dermatology
+salazar,renata,98561913,dmt,Dermatology
+stewart,myles,68207389,dmt,Dermatology
+rosas,river,23888320,dmt,Dermatology
+vazquez,paxton,29146594,dmt,Dermatology
+fox,haley,53157450,dmt,Dermatology
+vega,selene,29883999,dmt,Dermatology
+herman,dior,24281067,dmt,Dermatology
+meyers,mordechai,81902941,dmt,Dermatology
+hodges,harold,50778438,dmt,Dermatology
+martin,kaiya,16885975,dmt,Dermatology
+singleton,joy,98992042,dmt,Dermatology
+allison,castiel,10953494,dmt,Dermatology
+boyd,alexandra,59030597,dmt,Dermatology
+hickman,ramona,88743406,dcp,Diagnostic and Clinical Pathology
+conway,eddie,59293749,dcp,Diagnostic and Clinical Pathology
+valenzuela,bellamy,28719464,dcp,Diagnostic and Clinical Pathology
+schmitt,rayna,79751223,roc,Radiation Oncology
+mclean,stefan,79013165,roc,Radiation Oncology
+russo,desmond,42595400,roc,Radiation Oncology
+terrell,evangeline,20654238,roc,Radiation Oncology
+hart,rosalee,19378313,roc,Radiation Oncology
+enriquez,kendra,76163469,roc,Radiation Oncology
+villarreal,lyanna,90102027,roc,Radiation Oncology
+mcmahon,lana,94018284,roc,Radiation Oncology
+shelton,ty,22520183,roc,Radiation Oncology
+santiago,kai,46390947,roc,Radiation Oncology
+hansen,kareem,61878833,roc,Radiation Oncology
+cox,will,31157048,roc,Radiation Oncology
+mcmahon,holland,42291203,roc,Radiation Oncology
+villanueva,macy,76335609,roc,Radiation Oncology
+bauer,reginald,41378643,roc,Radiation Oncology
+schneider,romina,22618468,roc,Radiation Oncology
+chang,landon,87709960,roc,Radiation Oncology
+vazquez,salvatore,63261938,roc,Radiation Oncology
+lopez,mila,87862532,roc,Radiation Oncology
+avalos,marley,70302785,roc,Radiation Oncology
+dean,aleah,65796969,roc,Radiation Oncology
+mcclain,aliya,21796103,roc,Radiation Oncology
+lara,alijah,88903057,roc,Radiation Oncology
+page,bruce,51908453,roc,Radiation Oncology
+gross,gunner,72068635,roc,Radiation Oncology
+acosta,sky,61201784,uro,Urology
+frye,frida,28480168,uro,Urology
+kline,jakobe,37505533,uro,Urology
+rosales,lina,73867061,uro,Urology
+moreno,christian,51764225,uro,Urology
+webster,bryce,82852111,uro,Urology
+horn,kenzie,11259969,uro,Urology
+colon,haven,65818053,uro,Urology
+knox,aya,84728389,uro,Urology
+hoffman,nora,49086879,uro,Urology
+orozco,ari,48110996,uro,Urology
+mccarthy,lorelai,92563105,uro,Urology
+dorsey,dakota,27053422,uro,Urology
+faulkner,ethan,31250723,uro,Urology
+lamb,valery,33991744,uro,Urology
+rivas,abner,94082998,uro,Urology
+bass,maryam,90613965,uro,Urology
+perry,imani,76175628,uro,Urology
+truong,evangeline,43007389,uro,Urology
+marks,kane,99508533,uro,Urology
+cline,soren,74740183,uro,Urology
+yoder,louisa,87601069,uro,Urology
+clements,nicole,29764899,uro,Urology
+hubbard,dangelo,92098501,uro,Urology
+ayala,jamison,40177950,uro,Urology
+hampton,calliope,96204789,uro,Urology
+tran,weston,95312946,uro,Urology
+carlson,emerson,66670463,uro,Urology
+gonzales,nadia,93836612,uro,Urology
+griffin,emerie,72067197,uro,Urology
+clements,celine,46118857,uro,Urology
+fox,cameron,60664169,uro,Urology
+obrien,warren,84343523,uro,Urology
+christensen,kabir,54091730,uro,Urology
+hendrix,bryan,30051921,uro,Urology
+lee,princess,64861798,uro,Urology
+roach,serenity,42292284,uro,Urology
+blake,rebekah,82687467,uro,Urology
+petersen,rex,72504059,dra,Diagnostic Radiology
+lynch,helen,33157736,dra,Diagnostic Radiology
+woodward,rayna,98279778,dra,Diagnostic Radiology
+mcmahon,tinsley,83401969,dra,Diagnostic Radiology
+hunter,leanna,90971827,dra,Diagnostic Radiology
+bowen,juelz,50354320,dra,Diagnostic Radiology
+ponce,eileen,53971159,dra,Diagnostic Radiology
+pollard,lilianna,19207941,dra,Diagnostic Radiology
+blanchard,lilyana,15983605,dra,Diagnostic Radiology
+myers,murphy,39512779,dra,Diagnostic Radiology
+barton,valentin,24874850,dra,Diagnostic Radiology
+lugo,alonzo,23151728,dra,Diagnostic Radiology
+garcia,lee,24677612,dra,Diagnostic Radiology
+lawson,brooklyn,23760599,dra,Diagnostic Radiology
+conner,dustin,71395850,dra,Diagnostic Radiology
+barr,journey,61984345,dra,Diagnostic Radiology
+travis,alvin,94988399,dra,Diagnostic Radiology
+payne,clyde,42864061,dra,Diagnostic Radiology
+morales,ephraim,58351378,dra,Diagnostic Radiology
+blackburn,warren,46065801,dra,Diagnostic Radiology
+gordon,isabella,62066657,dra,Diagnostic Radiology
+gaines,nathalia,66529620,dra,Diagnostic Radiology
+phelps,shepard,93732236,dra,Diagnostic Radiology
+collier,kolton,95867239,dra,Diagnostic Radiology
+weiss,daxton,34022010,dra,Diagnostic Radiology
+meyer,hadlee,10783436,dra,Diagnostic Radiology
+wheeler,kamiyah,47968307,dra,Diagnostic Radiology
+lang,eliseo,73318115,dra,Diagnostic Radiology
+bennett,abner,73864650,dra,Diagnostic Radiology
+cantrell,helen,56070653,dra,Diagnostic Radiology
+doyle,rosalie,17840077,dra,Diagnostic Radiology
+winters,aiden,65845319,dra,Diagnostic Radiology
+mcpherson,wesson,77854833,dra,Diagnostic Radiology
+frost,jaylen,22990184,dra,Diagnostic Radiology
+hoffman,lawrence,35672336,dra,Diagnostic Radiology
+wiley,julie,75647485,dra,Diagnostic Radiology
+kirby,peyton,98528800,dra,Diagnostic Radiology
+bennett,julianna,30046424,dra,Diagnostic Radiology
+moyer,roy,50449628,dra,Diagnostic Radiology
+booth,samira,20579390,dra,Diagnostic Radiology
+fletcher,denver,21787455,dra,Diagnostic Radiology
+holt,landyn,86743457,dra,Diagnostic Radiology
+villa,alayna,58215940,dra,Diagnostic Radiology
+perry,rogelio,13273037,dra,Diagnostic Radiology
+barr,adriel,29067870,dra,Diagnostic Radiology
+bradford,kohen,60061761,dra,Diagnostic Radiology
+hodges,scott,75745463,dra,Diagnostic Radiology
+holloway,brendan,25210873,dra,Diagnostic Radiology
+glass,leighton,51138725,dra,Diagnostic Radiology
+jaramillo,aliana,39908679,dra,Diagnostic Radiology
+stark,haven,31174777,dra,Diagnostic Radiology
+norris,nathalia,56088240,dra,Diagnostic Radiology
+weaver,dakari,80060465,dra,Diagnostic Radiology
+stokes,alaina,88474527,dra,Diagnostic Radiology
+navarro,banks,43186420,dra,Diagnostic Radiology
+cruz,tinsley,40506530,dra,Diagnostic Radiology
+maddox,ayden,21090086,dra,Diagnostic Radiology
+wright,yamileth,91326716,dra,Diagnostic Radiology
+hester,kamilah,75541855,dra,Diagnostic Radiology
+buchanan,nataly,48671548,dra,Diagnostic Radiology
+ortega,cadence,48728152,dra,Diagnostic Radiology
+booth,fatima,88975519,dra,Diagnostic Radiology
+friedman,arturo,90186757,dra,Diagnostic Radiology
+moore,juliette,70712803,dra,Diagnostic Radiology
+christian,melina,90763002,dra,Diagnostic Radiology
+esparza,ivy,37823370,dra,Diagnostic Radiology
+khan,aurelia,39150014,dra,Diagnostic Radiology
+mcconnell,hassan,65114784,dra,Diagnostic Radiology
+orozco,idris,68494293,dra,Diagnostic Radiology
+chase,edwin,88203988,dra,Diagnostic Radiology
+fox,messiah,44994234,dra,Diagnostic Radiology
+nichols,renata,66457169,dra,Diagnostic Radiology
+norris,arjun,79691196,dra,Diagnostic Radiology
+henry,ayla,61864093,dra,Diagnostic Radiology
+murillo,gracelyn,84423404,dra,Diagnostic Radiology
+leach,dillon,82892559,dra,Diagnostic Radiology
+rogers,everlee,54012589,dra,Diagnostic Radiology
+ruiz,kason,52933211,dra,Diagnostic Radiology
+weiss,paris,67045986,dra,Diagnostic Radiology
+hebert,penelope,70891042,dra,Diagnostic Radiology
+miranda,jimmy,36012266,dra,Diagnostic Radiology
+hobbs,jayleen,85936055,dra,Diagnostic Radiology
+long,jamison,44758896,dra,Diagnostic Radiology
+pearson,eden,99621391,dra,Diagnostic Radiology
+guerra,melanie,29587454,dra,Diagnostic Radiology
+curtis,romina,85905767,dra,Diagnostic Radiology
+morton,riley,40303316,phf,Public Health and Preventive Family Medicine
+andrews,cassius,58033354,phf,Public Health and Preventive Family Medicine
+duran,jazmine,50698205,phf,Public Health and Preventive Family Medicine
+hensley,jeremiah,29012880,phf,Public Health and Preventive Family Medicine
+dixon,junior,63676554,phf,Public Health and Preventive Family Medicine
+escobar,danna,99319827,phf,Public Health and Preventive Family Medicine
+schaefer,keegan,32684333,phf,Public Health and Preventive Family Medicine
+haley,matias,40133756,phf,Public Health and Preventive Family Medicine
+lynch,dalary,95449390,phf,Public Health and Preventive Family Medicine
+chan,leonidas,70054357,phf,Public Health and Preventive Family Medicine
+hawkins,bailey,34970679,phf,Public Health and Preventive Family Medicine
+henry,bo,28248977,phf,Public Health and Preventive Family Medicine
+navarro,koda,15258027,phf,Public Health and Preventive Family Medicine
+compton,marcel,71456482,phf,Public Health and Preventive Family Medicine
+cline,cora,57055809,phf,Public Health and Preventive Family Medicine
+fuentes,foster,88066168,fme,Family Medicine integrated Emergency Medicine
+wilcox,nancy,67167878,fme,Family Medicine integrated Emergency Medicine
+acevedo,charlie,96392328,fme,Family Medicine integrated Emergency Medicine
+blackwell,finley,14957330,fme,Family Medicine integrated Emergency Medicine
+fitzpatrick,emilia,37108593,fme,Family Medicine integrated Emergency Medicine
+lin,ishaan,35475867,fme,Family Medicine integrated Emergency Medicine
+knapp,annabella,22495136,nro,Neurology
+day,arya,50076981,nro,Neurology
+quinn,zoe,80134937,nro,Neurology
+medrano,shay,72114804,nro,Neurology
+rios,kylian,59617704,nro,Neurology
+bowman,malaya,15957477,nro,Neurology
+lim,skylar,90500721,nro,Neurology
+montoya,kimora,33168174,nro,Neurology
+fox,hattie,96076878,nro,Neurology
+walsh,rosie,64153889,nro,Neurology
+blevins,addyson,30019610,nro,Neurology
+valenzuela,mitchell,90891021,nro,Neurology
+huffman,kaysen,93004497,nro,Neurology
+macias,eva,22224873,nro,Neurology
+cannon,sawyer,38036517,nro,Neurology
+mccullough,mathias,79564402,nro,Neurology
+chambers,donald,15754785,nro,Neurology
+mcintyre,sebastian,25267099,nro,Neurology
+beasley,bianca,63079463,nro,Neurology
+swanson,ryan,36716788,nro,Neurology
+carpenter,blaire,20821064,nro,Neurology
+ferguson,mathias,23270930,nro,Neurology
+kaur,kamari,55347176,nro,Neurology
+hanna,joseph,22580164,nro,Neurology
+abbott,jacqueline,82082701,nro,Neurology
+hammond,nicolas,84797356,nro,Neurology
+horton,aydin,86361434,nro,Neurology
+daniel,dayton,38977882,nro,Neurology
+bush,destiny,81479895,nro,Neurology
+williamson,cayden,31310743,nro,Neurology
+mills,karla,64056423,nro,Neurology
+gibson,kenji,77170906,nro,Neurology
+hall,avi,10759932,nro,Neurology
+khan,moises,67260180,nro,Neurology
+welch,carter,72003041,nro,Neurology
+potts,collins,69914136,nro,Neurology
+mcmillan,porter,13528014,nro,Neurology
+trejo,monica,59745769,nro,Neurology
+oconnell,briella,53592699,nro,Neurology
+colon,joel,23957475,nro,Neurology
+kline,marilyn,95023429,nro,Neurology
+mccarty,gunnar,15527198,nro,Neurology
+morris,alora,50677165,nro,Neurology
+zuniga,bowen,17000007,nro,Neurology
+acosta,blaire,98973026,nro,Neurology
+blackwell,juan,50630965,nro,Neurology
+simmons,elliana,41038628,nro,Neurology
+russo,gwen,74784500,vsu,Vascular Surgery
+kaur,demetrius,40443947,vsu,Vascular Surgery
+romero,dylan,63458828,vsu,Vascular Surgery
+marin,cruz,12068599,vsu,Vascular Surgery
+pham,cannon,61669139,vsu,Vascular Surgery
+mosley,vanessa,79174019,vsu,Vascular Surgery
+vu,avery,58701852,vsu,Vascular Surgery
+hudson,koa,66666789,vsu,Vascular Surgery
+bush,zane,25583032,vsu,Vascular Surgery
+brennan,derek,35859482,vsu,Vascular Surgery
+oneal,warren,26820835,vsu,Vascular Surgery
+ho,chelsea,39080668,XXX,NOT_MATCHED
+james,faith,40079935,XXX,NOT_MATCHED
+west,raymond,11799731,XXX,NOT_MATCHED
+estes,valerie,19898947,XXX,NOT_MATCHED
+cain,legacy,23393505,XXX,NOT_MATCHED
+carr,trenton,93183273,XXX,NOT_MATCHED
+bravo,joey,25387261,XXX,NOT_MATCHED
+mack,elian,80038607,XXX,NOT_MATCHED
+hardin,malia,21829867,XXX,NOT_MATCHED
+magana,margaret,64051494,XXX,NOT_MATCHED
+robinson,darian,91259067,XXX,NOT_MATCHED
+schmidt,yaretzi,84375152,XXX,NOT_MATCHED
+adkins,marilyn,37018061,XXX,NOT_MATCHED
+page,rafael,64347557,XXX,NOT_MATCHED
+glenn,amalia,13318687,XXX,NOT_MATCHED
+cameron,drew,18821915,XXX,NOT_MATCHED
+rosario,kennedy,37495841,XXX,NOT_MATCHED
+gomez,cynthia,64369648,XXX,NOT_MATCHED
+buchanan,marley,25293907,XXX,NOT_MATCHED
+pearson,noemi,40498581,XXX,NOT_MATCHED
+turner,hayley,17659977,XXX,NOT_MATCHED
+larson,peyton,41736376,XXX,NOT_MATCHED
+herman,demetrius,75958058,XXX,NOT_MATCHED
+moss,keira,43011824,XXX,NOT_MATCHED
+romero,landen,75243794,XXX,NOT_MATCHED
+obrien,tate,87433692,XXX,NOT_MATCHED
+carey,matthias,47533059,XXX,NOT_MATCHED
+coleman,alexis,36328591,XXX,NOT_MATCHED
+wagner,bria,86537030,XXX,NOT_MATCHED
+oneal,daphne,46219252,XXX,NOT_MATCHED
+lawson,daisy,66843216,XXX,NOT_MATCHED
+thompson,amalia,37481532,XXX,NOT_MATCHED
+morgan,jane,54014834,XXX,NOT_MATCHED
+french,felix,90401787,XXX,NOT_MATCHED
+lee,denver,74438631,XXX,NOT_MATCHED
+lynn,tanner,83511235,XXX,NOT_MATCHED
+espinoza,aspen,41246834,XXX,NOT_MATCHED
+bartlett,remington,14610406,XXX,NOT_MATCHED
+blevins,ledger,58045329,XXX,NOT_MATCHED
+oconnell,lyla,36769160,XXX,NOT_MATCHED
+reilly,brooke,40497223,XXX,NOT_MATCHED
+nash,alessia,99680990,XXX,NOT_MATCHED
+santana,kaylani,84080248,XXX,NOT_MATCHED
+gaines,wilder,70139293,XXX,NOT_MATCHED
+moody,rosalie,81632481,XXX,NOT_MATCHED
+hanna,natalie,58027595,XXX,NOT_MATCHED
+short,raul,88950446,XXX,NOT_MATCHED
+bridges,liana,74543912,XXX,NOT_MATCHED
+duarte,kenzie,80583822,XXX,NOT_MATCHED
+huang,marina,70066350,XXX,NOT_MATCHED
+robinson,enrique,48901766,XXX,NOT_MATCHED
+archer,axel,43158704,XXX,NOT_MATCHED
+mclaughlin,emani,74909896,XXX,NOT_MATCHED
+washington,clarissa,31695623,XXX,NOT_MATCHED
+ortiz,raymond,30792524,XXX,NOT_MATCHED
+esquivel,christian,73941187,XXX,NOT_MATCHED
+fernandez,zane,50348971,XXX,NOT_MATCHED
+reeves,robin,26656277,XXX,NOT_MATCHED
+sullivan,jalen,44283837,XXX,NOT_MATCHED
+english,juliana,54002337,XXX,NOT_MATCHED
+beasley,westley,12880144,XXX,NOT_MATCHED
+simmons,catherine,60479471,XXX,NOT_MATCHED
+deleon,avianna,72633673,XXX,NOT_MATCHED
+macdonald,hadleigh,99567693,XXX,NOT_MATCHED
+sexton,barrett,40445587,XXX,NOT_MATCHED
+gray,beau,11121231,XXX,NOT_MATCHED
+acevedo,princess,38461723,XXX,NOT_MATCHED
+vasquez,kori,90567816,XXX,NOT_MATCHED
+schroeder,ulises,14610156,XXX,NOT_MATCHED
+rogers,teresa,41647795,XXX,NOT_MATCHED
+cantrell,zyair,32767879,XXX,NOT_MATCHED
+salazar,owen,47660516,XXX,NOT_MATCHED
+finley,rafael,54177072,XXX,NOT_MATCHED
+west,bode,84431731,XXX,NOT_MATCHED
+correa,malcolm,29556891,XXX,NOT_MATCHED
+arias,aldo,99334223,XXX,NOT_MATCHED
+andrews,anaya,68068249,XXX,NOT_MATCHED
+gilmore,melany,81801689,XXX,NOT_MATCHED
+ventura,selena,72697491,XXX,NOT_MATCHED
+marquez,atlas,94322006,XXX,NOT_MATCHED
+schaefer,henrik,37326713,XXX,NOT_MATCHED
+guerrero,benson,90887470,XXX,NOT_MATCHED
+burnett,eduardo,87948410,XXX,NOT_MATCHED
+mathews,jimena,66296861,XXX,NOT_MATCHED
+kim,damien,22251663,XXX,NOT_MATCHED
+morrow,brett,77214795,XXX,NOT_MATCHED
+howe,yahir,61419690,XXX,NOT_MATCHED
+skinner,boone,53353028,XXX,NOT_MATCHED
+patel,lorenzo,99915997,XXX,NOT_MATCHED
+chang,brielle,78774889,XXX,NOT_MATCHED
+marin,stetson,24809964,XXX,NOT_MATCHED
+munoz,tyson,96903452,XXX,NOT_MATCHED
+stephens,enoch,12771011,XXX,NOT_MATCHED
+jordan,mathias,93087566,XXX,NOT_MATCHED
+griffith,rodrigo,28865512,XXX,NOT_MATCHED
+kirby,lorenzo,89641130,XXX,NOT_MATCHED
+norris,naomi,85504509,XXX,NOT_MATCHED
+carpenter,jimmy,65481347,XXX,NOT_MATCHED
+stafford,hope,32874138,XXX,NOT_MATCHED
+stephenson,kieran,35090073,XXX,NOT_MATCHED
+ferguson,braelyn,67643555,XXX,NOT_MATCHED
+hayes,athena,84559187,XXX,NOT_MATCHED
+fuller,adler,69613211,XXX,NOT_MATCHED
+graham,darren,96306887,XXX,NOT_MATCHED
+glenn,penny,10534103,XXX,NOT_MATCHED
+arias,corey,53338149,XXX,NOT_MATCHED
+charles,teagan,17071410,XXX,NOT_MATCHED
+pham,holly,55996588,XXX,NOT_MATCHED
+solis,aubrielle,64407255,XXX,NOT_MATCHED
+baldwin,chaim,99583120,XXX,NOT_MATCHED
+dyer,harris,92919150,XXX,NOT_MATCHED
+blair,giana,12010795,XXX,NOT_MATCHED
+hanna,giuliana,72587885,XXX,NOT_MATCHED
+ramirez,reuben,90883408,XXX,NOT_MATCHED
+sparks,lea,76971275,XXX,NOT_MATCHED
+patrick,vihaan,16173355,XXX,NOT_MATCHED
+murray,niko,63782690,XXX,NOT_MATCHED
+wilson,edwin,20355951,XXX,NOT_MATCHED
+gilbert,arielle,18015648,XXX,NOT_MATCHED
+taylor,myra,38333271,XXX,NOT_MATCHED
+guerrero,sage,97076920,XXX,NOT_MATCHED
+faulkner,stella,24285584,XXX,NOT_MATCHED
+medrano,lylah,77073874,XXX,NOT_MATCHED
+stephens,brianna,28829792,XXX,NOT_MATCHED
+delacruz,braylee,51770438,XXX,NOT_MATCHED
+velazquez,aspyn,10026084,XXX,NOT_MATCHED
+randall,rohan,61337865,XXX,NOT_MATCHED
+combs,anna,28914982,XXX,NOT_MATCHED
+miller,jedidiah,95093386,XXX,NOT_MATCHED
+cochran,mason,81160117,XXX,NOT_MATCHED
+pineda,hattie,11746329,XXX,NOT_MATCHED
+humphrey,jayleen,13454936,XXX,NOT_MATCHED
+blanchard,harley,86793546,XXX,NOT_MATCHED
+dawson,yareli,58056538,XXX,NOT_MATCHED
+carter,clay,57624217,XXX,NOT_MATCHED
+hogan,kiana,93288973,XXX,NOT_MATCHED
+wolfe,pablo,35077060,XXX,NOT_MATCHED
+walter,elsie,88285093,XXX,NOT_MATCHED
+moody,kamdyn,30106336,XXX,NOT_MATCHED
+pope,maddox,75779577,XXX,NOT_MATCHED
+wolf,castiel,35436345,XXX,NOT_MATCHED
+webb,ana,23870936,XXX,NOT_MATCHED
+rice,jonas,51287259,XXX,NOT_MATCHED
+maddox,lucian,98420988,XXX,NOT_MATCHED
+dennis,calum,18175476,XXX,NOT_MATCHED
+fletcher,truett,14699868,XXX,NOT_MATCHED
+avila,henley,61434385,XXX,NOT_MATCHED
+faulkner,cataleya,68281943,XXX,NOT_MATCHED
+serrano,mason,87237998,XXX,NOT_MATCHED
+charles,wesson,76328930,XXX,NOT_MATCHED
+gross,faye,70690465,XXX,NOT_MATCHED
+tanner,athena,82493296,XXX,NOT_MATCHED
+bryan,harlee,62376003,XXX,NOT_MATCHED
+savage,yusuf,94165957,XXX,NOT_MATCHED
+wyatt,jimmy,31039320,XXX,NOT_MATCHED
+huerta,antonio,92911477,XXX,NOT_MATCHED
+villa,paige,88213404,XXX,NOT_MATCHED
+mcclure,liv,50771863,XXX,NOT_MATCHED
+kaur,zaylee,25102267,XXX,NOT_MATCHED
+santiago,amari,36962631,XXX,NOT_MATCHED
+french,royal,12259621,XXX,NOT_MATCHED
+ventura,charlie,59992726,XXX,NOT_MATCHED
+sawyer,audrey,21209468,XXX,NOT_MATCHED
+finley,denise,17740601,XXX,NOT_MATCHED
+mitchell,miller,29734824,XXX,NOT_MATCHED
+douglas,alena,15960610,XXX,NOT_MATCHED
+mcclain,esme,22600116,XXX,NOT_MATCHED
+frank,kyng,47560327,XXX,NOT_MATCHED
+robbins,jensen,82462108,XXX,NOT_MATCHED
+moore,calum,60385095,XXX,NOT_MATCHED
+le,zavier,61177420,XXX,NOT_MATCHED
+moreno,willow,96458549,XXX,NOT_MATCHED
+beck,yousef,81296755,XXX,NOT_MATCHED
+bradley,leah,85348236,XXX,NOT_MATCHED
+finley,ember,73902601,XXX,NOT_MATCHED
+nichols,niklaus,83104226,XXX,NOT_MATCHED
+moran,paislee,12443781,XXX,NOT_MATCHED
+miles,kyler,53252607,XXX,NOT_MATCHED
+rodriguez,troy,56159945,XXX,NOT_MATCHED
+rivas,emery,99628223,XXX,NOT_MATCHED
+lewis,rodrigo,96379848,XXX,NOT_MATCHED
+nicholson,abraham,89148905,XXX,NOT_MATCHED
+ross,deacon,66767632,XXX,NOT_MATCHED
+barrera,kolton,28568512,XXX,NOT_MATCHED
+holmes,elise,32484495,XXX,NOT_MATCHED
+ware,royal,91441691,XXX,NOT_MATCHED
+bean,ayan,39102647,XXX,NOT_MATCHED
+brock,luisa,32140988,XXX,NOT_MATCHED
+howe,nikolai,94762032,XXX,NOT_MATCHED
+parrish,kylo,63634530,XXX,NOT_MATCHED
+sellers,jakob,39538908,XXX,NOT_MATCHED
+ford,marcos,99322034,XXX,NOT_MATCHED
+johnson,ari,47431628,XXX,NOT_MATCHED
+waters,mckenzie,69829259,XXX,NOT_MATCHED
+mahoney,opal,11677601,XXX,NOT_MATCHED
+weeks,sloan,98842976,XXX,NOT_MATCHED
+russo,idris,29379927,XXX,NOT_MATCHED
+bradford,rebecca,87617055,XXX,NOT_MATCHED
+daniel,michael,45367960,XXX,NOT_MATCHED
+galindo,julie,97735473,XXX,NOT_MATCHED
+pham,luciano,56897212,XXX,NOT_MATCHED
+dalton,banks,32972857,XXX,NOT_MATCHED
+boyd,koda,17163932,XXX,NOT_MATCHED
+pollard,kadence,83747631,XXX,NOT_MATCHED
+wong,jaylee,54845864,XXX,NOT_MATCHED
+knapp,felipe,82447030,XXX,NOT_MATCHED
+gomez,karla,74269178,XXX,NOT_MATCHED
+sellers,heidi,89177591,XXX,NOT_MATCHED
+patton,jimmy,90842563,XXX,NOT_MATCHED
+kennedy,dexter,17461779,XXX,NOT_MATCHED
+hendrix,rory,79613878,XXX,NOT_MATCHED
+durham,isaiah,29950971,XXX,NOT_MATCHED
+ware,edgar,73590975,XXX,NOT_MATCHED
+boyer,kamila,64347735,XXX,NOT_MATCHED
+grimes,noelle,16267273,XXX,NOT_MATCHED
+mcbride,koda,40997303,XXX,NOT_MATCHED
+woods,cruz,79112414,XXX,NOT_MATCHED
+calderon,griffin,97535821,XXX,NOT_MATCHED
+cohen,marco,33054420,XXX,NOT_MATCHED
+kelly,ensley,35561745,XXX,NOT_MATCHED
+singleton,evelyn,39708646,XXX,NOT_MATCHED
+barnett,edward,13507794,XXX,NOT_MATCHED
+drake,genesis,16523128,XXX,NOT_MATCHED
+estrada,chandler,38506568,XXX,NOT_MATCHED
+avila,lochlan,50750748,XXX,NOT_MATCHED
+fitzgerald,estelle,93219102,XXX,NOT_MATCHED
+hurley,ivy,46612514,XXX,NOT_MATCHED
+heath,gloria,63110050,XXX,NOT_MATCHED
+robertson,anais,33034531,XXX,NOT_MATCHED
+lindsey,leonardo,18973478,XXX,NOT_MATCHED
+small,koda,81328576,XXX,NOT_MATCHED
+moreno,emmaline,33037933,XXX,NOT_MATCHED
+prince,izabella,63150742,XXX,NOT_MATCHED
+smith,monica,12324114,XXX,NOT_MATCHED
+neal,leyla,68969318,XXX,NOT_MATCHED
+fowler,arjun,56748121,XXX,NOT_MATCHED
+weeks,nora,22970037,XXX,NOT_MATCHED
+russo,jianna,68491627,XXX,NOT_MATCHED
+khan,eddie,66016218,XXX,NOT_MATCHED
+murray,piper,94884461,XXX,NOT_MATCHED
+wade,mark,35955799,XXX,NOT_MATCHED
+martin,alena,43169091,XXX,NOT_MATCHED
+hopkins,payton,84603822,XXX,NOT_MATCHED
+trujillo,madeleine,15690558,XXX,NOT_MATCHED
+lamb,chris,70974454,XXX,NOT_MATCHED
+harper,ensley,61846922,XXX,NOT_MATCHED
+walter,reese,32735602,XXX,NOT_MATCHED
+arias,kenji,65597988,XXX,NOT_MATCHED
+lawrence,madelyn,36138570,XXX,NOT_MATCHED
+daniel,angie,53786568,XXX,NOT_MATCHED
+york,cassidy,99832947,XXX,NOT_MATCHED
+short,bryant,82446988,XXX,NOT_MATCHED
+cain,pearl,37077196,XXX,NOT_MATCHED
+hunt,addilynn,70099148,XXX,NOT_MATCHED
+curtis,banks,91942240,XXX,NOT_MATCHED
+lara,celia,40128853,XXX,NOT_MATCHED
+mcdowell,arthur,70784226,XXX,NOT_MATCHED
+cherry,jazmine,34701992,XXX,NOT_MATCHED
+leach,trace,27445784,XXX,NOT_MATCHED
+elliott,forrest,58698032,XXX,NOT_MATCHED
+hickman,marianna,67575154,XXX,NOT_MATCHED
+hardin,nora,29174844,XXX,NOT_MATCHED
+galindo,saige,95410580,XXX,NOT_MATCHED
+dorsey,lexie,58419954,XXX,NOT_MATCHED
+kerr,henley,27167626,XXX,NOT_MATCHED
+matthews,nadia,61763523,XXX,NOT_MATCHED
+hansen,palmer,36100859,XXX,NOT_MATCHED
+burke,noemi,62338832,XXX,NOT_MATCHED
+fuller,weston,42926523,XXX,NOT_MATCHED
+rice,diego,74038258,XXX,NOT_MATCHED
+oneal,paula,33377894,XXX,NOT_MATCHED
+avery,alana,85329181,XXX,NOT_MATCHED
+bailey,layla,32647493,XXX,NOT_MATCHED
+hail,harris,98309679,XXX,NOT_MATCHED
+melton,ermias,92596130,XXX,NOT_MATCHED
+ferguson,finn,76365420,XXX,NOT_MATCHED
+roberson,madalyn,60187310,XXX,NOT_MATCHED
+barber,hassan,86548088,XXX,NOT_MATCHED
+nixon,zaid,44651922,XXX,NOT_MATCHED
+kirk,abigail,87591454,XXX,NOT_MATCHED
+ahmed,dangelo,23645224,XXX,NOT_MATCHED
+stout,paris,62412196,XXX,NOT_MATCHED
+cohen,maria,96889545,XXX,NOT_MATCHED
+hoover,antonio,19437016,XXX,NOT_MATCHED
+houston,kylan,80528376,XXX,NOT_MATCHED
+lozano,mae,85145180,XXX,NOT_MATCHED
+white,raegan,44934660,XXX,NOT_MATCHED
+rivas,derrick,47588589,XXX,NOT_MATCHED
+woodard,macie,93884262,XXX,NOT_MATCHED
+woods,emir,74571580,XXX,NOT_MATCHED
+acevedo,serena,64259490,XXX,NOT_MATCHED
+delgado,jemma,47457303,XXX,NOT_MATCHED
+chan,mylah,47880571,XXX,NOT_MATCHED
+zuniga,eileen,46436304,XXX,NOT_MATCHED
+fuentes,lilyana,39077463,XXX,NOT_MATCHED
+oliver,jayceon,96364027,XXX,NOT_MATCHED
+best,leyla,39711816,XXX,NOT_MATCHED
+palacios,natasha,96482671,XXX,NOT_MATCHED
+hubbard,brynn,59314969,XXX,NOT_MATCHED
+mccarthy,anthony,28609596,XXX,NOT_MATCHED
+reid,tomas,97820281,XXX,NOT_MATCHED
+mcdowell,cash,62962317,XXX,NOT_MATCHED
+jordan,pablo,81151424,XXX,NOT_MATCHED
+casey,morgan,50456249,XXX,NOT_MATCHED
+ayers,hadlee,50609933,XXX,NOT_MATCHED
+blake,ismael,19968267,XXX,NOT_MATCHED
+alexander,mohamed,23346600,XXX,NOT_MATCHED
+rowe,murphy,80590228,XXX,NOT_MATCHED
+leonard,grace,33513453,XXX,NOT_MATCHED
+garrison,analia,27123383,XXX,NOT_MATCHED
+peterson,abby,39412029,XXX,NOT_MATCHED
+rios,jamie,94872747,XXX,NOT_MATCHED
+rhodes,jenesis,45660749,XXX,NOT_MATCHED
+bonilla,kaiden,80741688,XXX,NOT_MATCHED
+farmer,noemi,52519570,XXX,NOT_MATCHED
+costa,bryson,28495153,XXX,NOT_MATCHED
+lloyd,kara,15748939,XXX,NOT_MATCHED
+james,camilo,91475882,XXX,NOT_MATCHED
+hurley,reese,24588977,XXX,NOT_MATCHED
+dawson,alina,53467039,XXX,NOT_MATCHED
+kelley,daisy,31930685,XXX,NOT_MATCHED
+richardson,blair,22287379,XXX,NOT_MATCHED
+oconnor,izabella,90838546,XXX,NOT_MATCHED
+schwartz,quinn,80710262,XXX,NOT_MATCHED
+griffith,wes,61882605,XXX,NOT_MATCHED
+gillespie,jayson,61234650,XXX,NOT_MATCHED
+finley,baylor,65694797,XXX,NOT_MATCHED
+singleton,bethany,68297595,XXX,NOT_MATCHED
+crosby,amy,26278560,XXX,NOT_MATCHED
+romero,ada,60030735,XXX,NOT_MATCHED
+lucero,eliel,88147585,XXX,NOT_MATCHED
+porter,rayan,69935987,XXX,NOT_MATCHED
+weber,daphne,64734037,XXX,NOT_MATCHED
+marks,magnolia,83098557,XXX,NOT_MATCHED
+Number of unmatched residents: 334
+Number of positions available: 39
+true.
